@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Error Handling in Js</title>
+    </head>
+    <body>
+        <h1>Error Handling in JS</h1>
+        <p>Error handling in JavaScript is primarily done using <code>try...catch</code></p>
+        <p id="Error_message"></p>
+        <script>
+            try {
+                addalert("Welcome Guest");
+            } catch (error) {
+                document.getElementById("Error_message").innerHTML = error.message;
+            }
+            </script>
+    </body>
+</html>
